@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exzellent Verhandeln (Teil 3) – Kurszusammenfassung</title>
+<meta name="description" content="Detaillierte Kurszusammenfassung von „Exzellent Verhandeln mit Wilfried Franz – Teil 3“ (FBG eG): 20 goldwerte Tipps für erfolgreiche Verhandlungen.">
+
+<!-- Schriften: Playfair Display (Serif, Überschriften) + Inter (Sans, Text) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ===================================================================
+     DECK DESIGN – zentrale Stil-Variablen
+     =================================================================== */
+  :root {
+    --farbe-hintergrund: #F2ECE4;
+    --farbe-karte:       #FFFFFF;
+    --farbe-dunkel:      #26201B;
+    --farbe-akzent:      #A07D52;
+    --farbe-text:        #26201B;
+    --farbe-text-grau:   #6B6259;
+
+    --schrift-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --schrift-sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+    --radius:       18px;
+    --schatten:     0 10px 30px rgba(38, 32, 27, 0.08);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--farbe-hintergrund);
+    color: var(--farbe-text);
+    font-family: var(--schrift-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: 64px 40px;
+  }
+
+  .seite { max-width: 1100px; margin: 0 auto; }
+
+  .label {
+    font-family: var(--schrift-sans);
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--farbe-text-grau);
+    margin-bottom: 28px;
+  }
+
+  .ueberschrift {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 28px;
+  }
+  .ueberschrift::before {
+    content: "";
+    width: 6px;
+    align-self: stretch;
+    min-height: 56px;
+    background: var(--farbe-akzent);
+    border-radius: 3px;
+  }
+  .ueberschrift h1 {
+    font-family: var(--schrift-serif);
+    font-weight: 800;
+    font-size: 52px;
+    line-height: 1.06;
+    color: var(--farbe-dunkel);
+  }
+
+  .meta {
+    color: var(--farbe-text-grau);
+    font-size: 15px;
+    margin-bottom: 40px;
+    padding-left: 30px;
+  }
+  .meta strong { color: var(--farbe-dunkel); }
+
+  .video-rahmen {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--schatten);
+    margin-bottom: 48px;
+    background: var(--farbe-dunkel);
+  }
+  .video-rahmen iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border: 0;
+  }
+
+  .abschnitt { margin-top: 56px; }
+  .abschnitt-titel {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: var(--schrift-serif);
+    font-weight: 700;
+    font-size: 32px;
+    color: var(--farbe-dunkel);
+    margin-bottom: 22px;
+  }
+  .abschnitt-titel::before {
+    content: "";
+    width: 5px;
+    height: 30px;
+    background: var(--farbe-akzent);
+    border-radius: 3px;
+  }
+
+  .fliesstext {
+    color: var(--farbe-text);
+    font-size: 17px;
+    max-width: 780px;
+    margin-bottom: 18px;
+  }
+  .fliesstext.grau { color: var(--farbe-text-grau); }
+
+  /* ---------- Karten-Raster ---------- */
+  .karten {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 24px;
+    margin-top: 8px;
+  }
+
+  .karte {
+    background: var(--farbe-karte);
+    border-radius: var(--radius);
+    box-shadow: var(--schatten);
+    padding: 26px 28px;
+  }
+  .karte.dunkel { background: var(--farbe-dunkel); color: #F2ECE4; }
+  .karte.dunkel .karte-text { color: #C9C0B5; }
+  .karte.dunkel h3 { color: #FFFFFF; }
+
+  .nummer {
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    background: var(--farbe-akzent);
+    color: #FFFFFF;
+    font-family: var(--schrift-serif);
+    font-size: 20px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 16px;
+  }
+
+  .karte h3 {
+    font-size: 19px; font-weight: 700;
+    color: var(--farbe-dunkel);
+    margin-bottom: 8px;
+    line-height: 1.25;
+  }
+  .karte-text { color: var(--farbe-text-grau); font-size: 15px; }
+
+  /* ---------- Hervorhebungs-Box ---------- */
+  .box {
+    background: var(--farbe-karte);
+    border-left: 5px solid var(--farbe-akzent);
+    border-radius: var(--radius);
+    box-shadow: var(--schatten);
+    padding: 26px 32px;
+    margin-top: 24px;
+    max-width: 880px;
+  }
+  .box h4 { font-family: var(--schrift-serif); font-size: 21px; color: var(--farbe-dunkel); margin-bottom: 12px; }
+  .box p { color: var(--farbe-text-grau); font-size: 16px; }
+  .box p + p { margin-top: 10px; }
+  .box strong { color: var(--farbe-dunkel); }
+
+  /* Bambus-Akronym */
+  .akronym { list-style: none; margin-top: 6px; }
+  .akronym li { display: flex; gap: 14px; align-items: baseline; padding: 7px 0; }
+  .akronym .buchstabe {
+    flex: 0 0 auto;
+    font-family: var(--schrift-serif); font-weight: 700;
+    font-size: 20px; color: var(--farbe-akzent);
+    width: 22px;
+  }
+  .akronym .erkl { color: var(--farbe-text-grau); font-size: 15.5px; }
+  .akronym .erkl b { color: var(--farbe-dunkel); font-weight: 600; }
+
+  .zitat {
+    font-family: var(--schrift-serif);
+    font-style: italic;
+    font-size: 27px;
+    color: var(--farbe-akzent);
+    text-align: center;
+    margin-top: 72px;
+    max-width: 820px;
+    margin-left: auto; margin-right: auto;
+    line-height: 1.4;
+  }
+
+  .fusszeile {
+    margin-top: 64px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(38, 32, 27, 0.12);
+    color: var(--farbe-text-grau);
+    font-size: 14px;
+    text-align: center;
+  }
+  .fusszeile a { color: var(--farbe-akzent); text-decoration: none; }
+
+  @media (max-width: 600px) {
+    body { padding: 40px 22px; }
+    .ueberschrift h1 { font-size: 32px; }
+    .abschnitt-titel { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+  <div class="seite">
+
+    <div class="label">Kurs · Verhandeln · Teil 3 von 3</div>
+
+    <div class="ueberschrift">
+      <h1>Exzellent verhandeln — Teil 3</h1>
+    </div>
+    <p class="meta">
+      Mit <strong>Wilfried Franz</strong>, Unternehmer aus Berlin &nbsp;·&nbsp; Quelle: <strong>FBG eG</strong>
+      &nbsp;·&nbsp; Teil 3: 20 goldwerte Tipps &nbsp;·&nbsp; ca. 27,5 Min.
+    </p>
+
+    <!-- Eingebettetes YouTube-Video -->
+    <div class="video-rahmen">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/BeqJxLWGhn8"
+        title="Exzellent Verhandeln mit Wilfried Franz – Teil 3 (FBG eG)"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <!-- ===================== EINLEITUNG ===================== -->
+    <div class="abschnitt">
+      <h2 class="abschnitt-titel">Worum geht es?</h2>
+      <p class="fliesstext">
+        Die drei Lektionen bauen aufeinander auf: Teil 1 lieferte die <strong>12 Grundsätze</strong>, Teil 2
+        die <strong>7 taktischen Überlegungen</strong> und die <strong>15 Vorbereitungsfragen</strong>. Zum
+        Abschluss gibt Wilfried Franz nun <strong>20 goldwerte Tipps</strong> für erfolgreiche Verhandlungen –
+        mit dem Fokus, auf welche Schwierigkeiten du stößt und wie du sie löst.
+      </p>
+    </div>
+
+    <!-- ===================== 20 TIPPS ===================== -->
+    <div class="abschnitt">
+      <h2 class="abschnitt-titel">Die 20 goldwerten Tipps</h2>
+      <div class="karten">
+        <div class="karte">
+          <div class="nummer">1</div>
+          <h3>Vorbereitung zahlt sich aus</h3>
+          <p class="karte-text">Die Vorbereitung nach den 15 Fragen ist anfangs mühsam – aber eine der wichtigsten Investitionen. Mit Übung brauchst du deutlich weniger Zeit.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">2</div>
+          <h3>Priorisieren & markieren</h3>
+          <p class="karte-text">Die Punkte so markieren, dass du sie mit einem Blick erfasst. Du brauchst nur einen kleinen Teil der Argumente – die Vorbereitung schärft den Blick fürs Wesentliche.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">3</div>
+          <h3>Ziele wie ein Staatsgeheimnis</h3>
+          <p class="karte-text">Zwei Fragen immer klären: Was willst du erreichen (Markt/Preise kennen)? Und wie baust du zu Beginn ein Sympathiefeld auf? Ziele schriftlich fixieren, geheim halten.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">4</div>
+          <h3>Deine „heiligen Kühe“</h3>
+          <p class="karte-text">Wisse, worin du standhaft bleibst (z. B. keine Zahlung ohne gesicherte Finanzierung). Auch der Partner hat Unverhandelbares – frag: „Wo haben Sie Verhandlungsspielraum?“</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">5</div>
+          <h3>Kompromissräume ausloten</h3>
+          <p class="karte-text">Nicht alle Karten zeigen. Je mehr man fordert, desto mehr erreicht man (Gebrauchtwagen-Effekt). 5 % Nachlass sind fast immer drin. Nie nachgeben ohne Gegenleistung.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">6</div>
+          <h3>Knackpunkte ans Ende</h3>
+          <p class="karte-text">Bei Stillstand nicht abbrechen – den Punkt zum Schluss aufheben und „Pakete schnüren“ (Geben & Nehmen). Niemand lässt am Ende wegen eines einzigen Punktes alles scheitern.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">7</div>
+          <h3>Lass dich vom Nein nicht entmutigen</h3>
+          <p class="karte-text">„Verkaufen beginnt erst beim Nein.“ Mutig fragen: „Warum nicht?“ – bei ehrlicher Kommunikation lassen sich ablehnende Haltungen oft entkräften.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">8</div>
+          <h3>Sprich im Konjunktiv</h3>
+          <p class="karte-text">„Könnten Sie sich vorstellen …“, „Wäre es eine Option …“ – so signalisierst du, dass du noch um Lösungen ringst, und legst dich nicht zu früh fest.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">9</div>
+          <h3>Dolmetscher & Berater</h3>
+          <p class="karte-text">Nie vom Partner bezahlen lassen, eigene vertrauenswürdige Empfehlung nutzen. Vorsicht mit Witzen und „Gesicht wahren“ in anderen Kulturen – sonst wird unterschrieben, aber nie ausgeführt.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">10</div>
+          <h3>Vorsicht bei Ultimaten</h3>
+          <p class="karte-text">Überrumpelung und Überraschungsanrufe: um einen neuen Termin bitten. Mit echten Alternativen (Frage 15) ruhig die Tasche packen – oft ändert der Partner schlagartig den Ton.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">11</div>
+          <h3>Wenn es unfair wird: Bambus</h3>
+          <p class="karte-text">„Ich möchte das überschlafen.“ Erst zuhören, Verständnis zeigen, Dampf ablassen lassen. Hilfreich ist die Bambustechnik (siehe unten) – nachgeben und wieder aufrichten.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">12</div>
+          <h3>Der Verhandlungsabbruch</h3>
+          <p class="karte-text">Bei großen Deals oft Taktik: kurz vor Schluss abbrechen, um mehr herauszuholen. Vorsicht bei geforderter Exklusivität. Nervenkrieg aushalten – nicht zuerst zurückrufen.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">13</div>
+          <h3>Pünktlichkeit</h3>
+          <p class="karte-text">Unpünktlichkeit schwächt deine Position – kann aber auch unfaire Methode sein. Lässt man dich ohne Erklärung über 15 Min. warten: gehen und neuen Termin anbieten.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">14</div>
+          <h3>Namen & Führung</h3>
+          <p class="karte-text">Visitenkarten in der Sitzordnung vor dich legen, Partner mit Namen ansprechen. Führung übernehmen: nicken/Kopf schütteln, gute Aussagen später zitieren („Herr Meier sagte ja richtig …“).</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">15</div>
+          <h3>Aufschiebend bedingte Verträge</h3>
+          <p class="karte-text">Hängt die Wirksamkeit an Gremien oder Bankfinanzierung? Im Vertrag regeln, was passiert, wenn die Finanzierung scheitert – mindestens Kostenübernahme.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">16</div>
+          <h3>Rette dich aus negativem Stress</h3>
+          <p class="karte-text">Wer emotional „kippt“, ist auf der Verliererstraße. Um eine Pause bitten, bewegen, sich beraten. Bei emotionalem Partner: „Driften wir nicht in eine ungewollte Richtung – ist das in Ihrem Interesse?“</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">17</div>
+          <h3>Echte vs. Schein-Streitpunkte</h3>
+          <p class="karte-text">Immer fragen: Worum geht es hier eigentlich? In aller Regel um Geld und Risiken – alles andere ist „juristische Technik“. Darauf konzentrieren, kleine Siege überlassen.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">18</div>
+          <h3>Gleiches Recht für alle</h3>
+          <p class="karte-text">Ungleiche Klauseln (z. B. Haftung: Vermieter nur bei grober, Mieter schon bei einfacher Fahrlässigkeit) auf Gleichbehandlung umstellen. Zeigt: Du liest gründlich.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">19</div>
+          <h3>Eigene Vertragsentwürfe</h3>
+          <p class="karte-text">Im Internet nach Formularverträgen schauen – aber Vorsicht: Vorlagen aus dem Schreibwarengeschäft sind oft nicht auf dem neuesten Stand der Rechtsprechung.</p>
+        </div>
+        <div class="karte">
+          <div class="nummer">20</div>
+          <h3>Unterschreibe nichts Ungelesenes</h3>
+          <p class="karte-text">Als Vollkaufmann erwartet jedes Gericht, dass du das Kleingedruckte gelesen hast. Lies und verstehe alles – auch bei AGB-Änderungen von Banken oder Plattformen.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== BAMBUSTECHNIK ===================== -->
+    <div class="abschnitt">
+      <h2 class="abschnitt-titel">Die Bambustechnik im Detail (zu Tipp 11)</h2>
+      <p class="fliesstext grau">
+        Der Bambus leistet dem Sturm keinen Widerstand – er biegt sich, gibt nach und richtet sich wieder
+        auf. Das Wort <strong>BAMBUS</strong> ist zugleich eine Merkhilfe:
+      </p>
+      <div class="box">
+        <ul class="akronym">
+          <li><span class="buchstabe">B</span><span class="erkl"><b>Bestätigen / bejahen</b> – „Ja, ich verstehe das Problem.“</span></li>
+          <li><span class="buchstabe">A</span><span class="erkl"><b>Aufmerksamkeit & Anerkennung</b> signalisieren – „Sagen Sie mir doch bitte …“</span></li>
+          <li><span class="buchstabe">M</span><span class="erkl"><b>Mängel zugeben</b> – „Da ist leider passiert …“</span></li>
+          <li><span class="buchstabe">B</span><span class="erkl"><b>Bereitschaft zum Diskutieren</b> zeigen – „Reden wir darüber, wie wir gemeinsam …“</span></li>
+          <li><span class="buchstabe">U</span><span class="erkl"><b>Umlenken der Emotionen</b> auf die Sachebene – „Wie können wir jetzt am besten …“</span></li>
+          <li><span class="buchstabe">S</span><span class="erkl"><b>Sachgerechtigkeit</b> anstreben – „Ich sehe zwei Wege …“</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ===================== ABSCHLUSS: TEAM ===================== -->
+    <div class="abschnitt">
+      <h2 class="abschnitt-titel">Abschlussgedanke: das richtige Team</h2>
+      <p class="fliesstext">
+        Kein Mensch vereint alle Fähigkeiten, um ein <em>großes</em> Unternehmen aufzubauen – wir sind auf
+        Ergänzung angelegt. Wilfried Franz empfiehlt, um eine gute Idee herum ein Team zu bauen, in dem jeder
+        in seinem Bereich bereits praktische Erfolge hat. Besonders bewährt ist diese Dreierkombination:
+      </p>
+      <div class="karten">
+        <div class="karte dunkel">
+          <h3>Branchenkenner / Techniker</h3>
+          <p class="karte-text">Kreativ und mutig, mit echtem Fachwissen der Branche.</p>
+        </div>
+        <div class="karte dunkel">
+          <h3>Verkäufer / Marketing</h3>
+          <p class="karte-text">Verkaufsstark und zugleich Marketing-Spezialist.</p>
+        </div>
+        <div class="karte dunkel">
+          <h3>Finanzer</h3>
+          <p class="karte-text">Überzeugt Geldgeber und kann Bilanzen lesen.</p>
+        </div>
+      </div>
+      <div class="box">
+        <p>Einer der häufigsten Fehler junger Unternehmer: eine gute Idee zu haben, aber <strong>von der
+        Branche keine Ahnung</strong>.</p>
+      </div>
+    </div>
+
+    <!-- ===================== HANDOUT ===================== -->
+    <div class="abschnitt">
+      <h2 class="abschnitt-titel">Handout & Coaching</h2>
+      <div class="box">
+        <h4>Das komplette Handout aller drei Sessions</h4>
+        <p>Enthält u. a. die Berechnung von Personalkosten und Investitionen, die Kostenplanung für ein
+        Ladengeschäft, Grundgedanken zu Umsatz- und Rentabilitätsplanung sowie die vollständige
+        Verhandlungsvorbereitung für einen Gewerbemietvertrag (über 100 Seiten).</p>
+        <p>Zusammen mit einem einmaligen Coaching per Zoom mit einem erfahrenen Unternehmer kostet es
+        <strong>einmalig 195 € inkl. 19 % MwSt.</strong> (als Vorgründungskosten steuerlich absetzbar – auch
+        ohne bereits gegründete Firma). Der Gewinn wird zu 100 % an eine gemeinnützige Organisation gespendet.
+        Bestellung per Mail an <strong>wilfried-franz@gmx.de</strong>.</p>
+        <p style="font-size:14px;">Hinweis: Für professionelle Start-up-Beratung inkl. Fördermittel/Finanzierung verweist der Referent auf die X-Group Berlin (x-grup.de, kostenlose Erstberatung). Alle Angaben stammen aus dem Video.</p>
+      </div>
+    </div>
+
+    <!-- Schluss-Zitat -->
+    <p class="zitat">„Der Bambus leistet dem Sturm keinen Widerstand – er biegt sich, gibt nach und steht dann wieder auf.“</p>
+
+    <div class="fusszeile">
+      Zusammenfassung erstellt für interne Kurszwecke · Inhaltliche Quelle:
+      <a href="https://youtu.be/BeqJxLWGhn8">„Exzellent Verhandeln mit Wilfried Franz – Teil 3“ – FBG eG</a><br>
+      Aufbereitet für Impact4Entrepreneurship gGmbH
+    </div>
+
+  </div>
+</body>
+</html>
